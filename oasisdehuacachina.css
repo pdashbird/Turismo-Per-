@@ -1,0 +1,78 @@
+/* Reset básico para evitar márgenes y paddings inconsistentes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo general de la página */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f7;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Contenedor principal */
+header {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #e6f0ff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Título principal */
+header h1 {
+    text-align: center;
+    color: #004080;
+    margin-bottom: 25px;
+    font-size: 2.5rem;
+}
+
+/* Contenedor de contenido */
+.padre {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Títulos de cada sección */
+.padre p {
+    font-weight: 700;
+    color: #0066cc;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+/* Lista de características */
+.padre li {
+    list-style-type: disc;
+    margin-left: 20px;
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+/* Imágenes con tamaño uniforme */
+.padre img {
+    width: 100%;
+    max-width: 450px; /* ancho máximo */
+    height: 300px; /* altura fija */
+    object-fit: cover; /* para que la imagen mantenga proporción y cubra el área */
+    border-radius: 8px;
+    margin-top: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* Responsive para móviles */
+@media (max-width: 600px) {
+    header {
+        padding: 15px;
+    }
+    .padre img {
+        height: 200px;
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,92 @@
+/* --- Reset básico y estilo general --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7fafc;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* --- Contenedor principal del header --- */
+header {
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+    background-color: #ffffff;
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* --- Título --- */
+header h1 {
+    font-size: 3rem;
+    color: #2a6599;
+    text-align: center;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+/* --- Contenedor flexible para texto e imagen --- */
+.padre {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* --- Texto --- */
+.padre p {
+    font-size: 1.15rem;
+    text-align: justify;
+    color: #444444;
+    padding: 0 15px;
+}
+
+/* --- Imagen --- */
+.padre img {
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+    display: block;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+}
+
+.padre img:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+/* --- Diseño responsivo para pantallas más anchas --- */
+@media (min-width: 768px) {
+    .padre {
+        flex-direction: row;
+        align-items: center;
+    }
+    .padre p {
+        flex: 1;
+        padding-right: 30px;
+    }
+    .padre img {
+        flex: 1;
+        max-width: 450px;
+        margin: 0;
+    }
+}
+
+/* --- Ajustes para móviles --- */
+@media (max-width: 400px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    .padre p {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+}
